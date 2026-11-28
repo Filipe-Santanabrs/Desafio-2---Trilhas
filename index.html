@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulário de inscrição | Trilhas</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="pagina">
+    <section class="inscricao" aria-labelledby="titulo">
+      <div class="conteudo">
+        <header>
+          <h1 id="titulo">Formulário de inscrição</h1>
+          <p>Preencha os dados abaixo para fazer sua inscrição no Programa Trilhas.</p>
+        </header>
+
+        <form id="formulario" novalidate>
+          <h2>Informações do participante</h2>
+
+          <div class="campo">
+            <label for="nome">Nome completo</label>
+            <input id="nome" name="nome" type="text" placeholder="Maria Silva" autocomplete="name">
+          </div>
+
+          <div class="campo">
+            <label for="nascimento">Data de nascimento</label>
+            <input id="nascimento" name="nascimento" type="text" placeholder="06/05/2000" inputmode="numeric" autocomplete="bday" aria-describedby="erro-nascimento">
+            <span class="erro" id="erro-nascimento" aria-live="polite"></span>
+          </div>
+
+          <div class="campo">
+            <label for="cpf">CPF</label>
+            <input id="cpf" name="cpf" type="text" placeholder="123.456.789-00" inputmode="numeric" aria-describedby="erro-cpf">
+            <span class="erro" id="erro-cpf" aria-live="polite"></span>
+          </div>
+
+          <div class="campo">
+            <label for="sexo">Sexo</label>
+            <select id="sexo" name="sexo">
+              <option value="">Selecione</option>
+              <option>Feminino</option>
+              <option>Masculino</option>
+              <option>Outro</option>
+              <option>Prefiro não informar</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="email">E-mail</label>
+            <input id="email" name="email" type="email" placeholder="daianesilva@gmail.com" autocomplete="email" aria-describedby="erro-email">
+            <span class="erro" id="erro-email" aria-live="polite"></span>
+          </div>
+
+          <div class="campo">
+            <label for="telefone">Telefone</label>
+            <input id="telefone" name="telefone" type="tel" placeholder="(98) 98888-8888" autocomplete="tel" aria-describedby="erro-telefone">
+            <span class="erro" id="erro-telefone" aria-live="polite"></span>
+          </div>
+
+          <label class="termos">
+            <input type="checkbox" name="termos">
+            <span>Declaro que li e concordo com os <strong>Termos e Condições</strong> e com a <strong>Política de Privacidade.</strong></span>
+          </label>
+
+          <div class="acoes">
+            <button class="cancelar" type="button">Cancelar</button>
+            <button class="enviar" type="submit">Fazer inscrição</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <aside class="painel" aria-label="Programa Trilhas">
+      <img class="ilustracao" src="ilustracao-nova.png" alt="Estudante sentado sobre livros, ao lado de um lápis e uma mochila">
+      <div class="marcas" role="img" aria-label="Trilhas e Inova Maranhão">
+        <span class="marca-trilhas"><span class="simbolo-trilhas" aria-hidden="true">≋</span>trilhas</span>
+        <span class="divisor" aria-hidden="true"></span>
+        <span class="marca-inova">INOVA<small>MARANHÃO</small></span>
+      </div>
+    </aside>
+  </main>
+</body>
+</html>
