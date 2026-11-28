@@ -1,0 +1,367 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: 'Century Gothic', 'Trebuchet MS', Arial, sans-serif;
+  color: #292524;
+  background: #1b1b1b;
+}
+
+body {
+  margin: 0;
+}
+
+.pagina {
+  min-height: 100vh;
+}
+
+.inscricao {
+  min-height: 100vh;
+  padding: 36px 24px;
+  background: #fff;
+}
+
+.conteudo {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 20px;
+  line-height: 1.25;
+  font-weight: 700;
+}
+
+header p {
+  margin: 0;
+  color: #57534e;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+h2 {
+  margin: 38px 0 20px;
+  font-size: 13px;
+}
+
+.campo {
+  margin-bottom: 18px;
+}
+
+.campo label {
+  display: block;
+  margin-bottom: 5px;
+  color: #57534e;
+  font-size: 11px;
+}
+
+.campo input, .campo select {
+  display: block;
+  width: 100%;
+  height: 40px;
+  padding: 0 12px;
+  border: 1px solid #d6d3d1;
+  border-radius: 5px;
+  background: white;
+  color: #292524;
+  font: inherit;
+  font-size: 13px;
+}
+
+.campo input::placeholder {
+  color: #78716c;
+  opacity: 1;
+}
+
+.campo input:focus, .campo select:focus {
+  outline: 2px solid #f3541c;
+  outline-offset: 1px;
+}
+
+.campo input[aria-invalid="true"] {
+  border-color: #e43a31;
+}
+
+.erro {
+  display: block;
+  color: #dc2626;
+  font-size: 11px;
+  margin-top: 5px;
+}
+
+.erro:empty {
+  display: none;
+}
+
+.termos {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 36px;
+  color: #57534e;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.termos input {
+  margin: 2px 0 0;
+  accent-color: #e63b0b;
+}
+
+.termos strong {
+  color: #e63b0b;
+  font-weight: 600;
+}
+
+.acoes {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 48px;
+}
+
+button {
+  min-height: 44px;
+  padding: 0 20px;
+  border: 1px solid #e63b0b;
+  border-radius: 5px;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.cancelar {
+  background: #fff;
+  color: #e63b0b;
+}
+
+.enviar {
+  background: #e63b0b;
+  color: #fff;
+}
+
+.painel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  aspect-ratio: 284 / 378;
+  background: #2135a6;
+}
+
+.ilustracao {
+  display: block;
+  width: 78%;
+  height: auto;
+  margin-top: 21%;
+}
+
+.marcas {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .45em;
+  margin-top: 13%;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  font-size: clamp(13px, 2.1vw, 29px);
+  line-height: 1;
+}
+
+.marca-trilhas {
+  display: flex;
+  align-items: center;
+  gap: .18em;
+  font-weight: 800;
+  letter-spacing: -.04em;
+}
+
+.simbolo-trilhas {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: .78em;
+  height: .78em;
+  border-radius: .17em;
+  background: #fff;
+  color: #2135a6;
+  font-size: .72em;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.divisor {
+  height: 1.15em;
+  width: 1px;
+  background: #fff;
+}
+
+.marca-inova {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: .55em;
+  font-weight: 400;
+  letter-spacing: -.05em;
+}
+
+.marca-inova small {
+  margin-top: .15em;
+  font-size: .34em;
+  font-weight: 700;
+  letter-spacing: .02em;
+}
+
+@media (min-width: 768px) {
+  .pagina {
+    display: grid;
+    grid-template-columns: 51.2% 48.8%;
+    align-items: stretch;
+  }
+
+  .painel {
+    min-height: 100vh;
+  }
+
+  .inscricao {
+    padding: clamp(30px, 5.3vw, 62px) 10.4% clamp(30px, 5vw, 58px);
+  }
+
+  h1 {
+    margin-bottom: clamp(4px, .7vw, 8px);
+    font-size: clamp(11px, 1.88vw, 22px);
+  }
+
+  header p {
+    font-size: clamp(7px, 1.2vw, 14px);
+  }
+
+  h2 {
+    margin: clamp(22px, 3.9vw, 45px) 0 clamp(11px, 2vw, 23px);
+    font-size: clamp(7px, 1.2vw, 14px);
+  }
+
+  .campo {
+    margin-bottom: clamp(10px, 1.8vw, 21px);
+  }
+
+  .campo label {
+    margin-bottom: clamp(3px, .5vw, 6px);
+    font-size: clamp(6px, 1vw, 12px);
+  }
+
+  .campo input, .campo select {
+    height: clamp(23px, 3.9vw, 46px);
+    padding: 0 clamp(6px, 1vw, 12px);
+    font-size: clamp(7px, 1.2vw, 14px);
+  }
+
+  .erro {
+    margin-top: clamp(3px, .5vw, 6px);
+    font-size: clamp(6px, 1vw, 12px);
+  }
+
+  .termos {
+    gap: clamp(6px, 1vw, 12px);
+    margin-top: clamp(24px, 4vw, 47px);
+    font-size: clamp(7px, 1.2vw, 14px);
+  }
+
+  .termos input {
+    width: clamp(10px, 1.7vw, 20px);
+    height: clamp(10px, 1.7vw, 20px);
+    flex: none;
+  }
+
+  .acoes {
+    gap: clamp(7px, 1.2vw, 14px);
+    margin-top: clamp(29px, 5vw, 58px);
+  }
+
+  button {
+    min-height: clamp(23px, 3.9vw, 46px);
+    padding: 0 clamp(10px, 1.8vw, 21px);
+    font-size: clamp(7px, 1.2vw, 14px);
+  }
+
+}
+
+/* Em telas menores, o formulário e o painel ficam em uma única coluna. */
+@media (max-width: 767px) {
+  :root {
+    background: #2135a6;
+  }
+
+  .inscricao {
+    min-height: 0;
+    padding: 32px 20px 40px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  header p {
+    font-size: 15px;
+  }
+
+  h2 {
+    margin: 32px 0 20px;
+    font-size: 15px;
+  }
+
+  .campo label {
+    font-size: 14px;
+  }
+
+  .campo input, .campo select {
+    height: 48px;
+    font-size: 16px;
+  }
+
+  .erro {
+    font-size: 13px;
+    line-height: 1.4;
+  }
+
+  .termos {
+    margin-top: 28px;
+    font-size: 14px;
+  }
+
+  .termos input {
+    flex: none;
+    width: 18px;
+    height: 18px;
+  }
+
+  .acoes {
+    flex-wrap: wrap;
+    margin-top: 32px;
+  }
+
+  button {
+    flex: 1 1 120px;
+    min-height: 48px;
+    font-size: 14px;
+  }
+
+  .painel {
+    aspect-ratio: auto;
+    padding: 40px 20px;
+  }
+
+  .ilustracao {
+    width: min(78%, 320px);
+    margin-top: 0;
+  }
+
+  .marcas {
+    margin-top: 28px;
+    font-size: 22px;
+  }
+
+}
