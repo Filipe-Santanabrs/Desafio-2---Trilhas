@@ -35,7 +35,7 @@ function dataValida(valor) {
 const regras = {
   nascimento: valor => dataValida(valor) ? '' : 'Informe uma data existente, no formato DD/MM/AAAA, que não seja futura.',
   cpf: valor => cpfValido(valor) ? '' : 'Informe um CPF válido com 11 números.',
-  email: valor => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(valor) ? '' : 'Insira um e-mail válido.',
+  email: valor => /^[^\s@.]+(?:\.[^\s@.]+)*@[a-zA-Z0-9]+(?:[a-zA-Z0-9-]*[a-zA-Z0-9])?(?:\.[a-zA-Z0-9]+(?:[a-zA-Z0-9-]*[a-zA-Z0-9])?)+$/.test(valor) ? '' : 'Insira um e-mail válido.',
   telefone: valor => /^[\d\s()+.-]+$/.test(valor) && /^\d{10,11}$/.test(valor.replace(/\D/g, '')) ? '' : 'Insira um telefone válido com DDD e 10 ou 11 números.'
 };
 
