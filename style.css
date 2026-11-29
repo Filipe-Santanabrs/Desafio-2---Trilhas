@@ -148,10 +148,22 @@ button {
 .marcas { display: block; width: min(212px, 70%); height: auto; }
 
 @media (min-width: 900px) {
-  .pagina { display: grid; grid-template-columns: 1fr 1fr; align-items: start; }
-  .inscricao { min-height: 100vh; padding: 48px clamp(32px, 4.88vw, 64px); }
-  .painel { position: sticky; top: 0; height: 100vh; min-height: 0; gap: clamp(32px, 8vh, 71px); }
-  .ilustracao { width: min(100%, 500px, calc(100vh - 200px)); }
+  .pagina { display: grid; grid-template-columns: 51.25% 48.75%; align-items: start; }
+  .inscricao { min-height: 100vh; padding: 48px clamp(32px, 5vw, 64px); }
+  .painel {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    min-height: 0;
+    justify-content: flex-start;
+    gap: min(71px, 8.53vh);
+    padding: min(140px, 16.83vh) 24px 32px;
+  }
+  .ilustracao {
+    width: min(100%, 500px, max(0px, calc(100vh - 240px)));
+    transform: translateX(-1.2%);
+  }
+  .marcas { transform: translateX(8.5%); }
 }
 
 @media (max-width: 480px) {
